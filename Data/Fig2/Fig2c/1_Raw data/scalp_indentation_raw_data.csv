@@ -1,0 +1,151 @@
+﻿Participant_ID,Scalp_location,Contact_area_mm2,Stage_order,Perceptual_stage,Indentation_depth_mm,Force_N,Pressure_MPa
+P7,Frontal scalp,1,1,Start,0.0000,0.0000,0.0000
+P7,Frontal scalp,1,2,Initial force perception,0.5000,0.0490,0.0490
+P7,Frontal scalp,1,3,First force-change perception,0.5000,0.0690,0.0690
+P7,Frontal scalp,1,4,Second force-change perception,1.5000,0.2200,0.2200
+P7,Frontal scalp,1,5,Discomfort threshold,2.9000,0.3400,0.3400
+P7,Vertex scalp,1,1,Start,0.0000,0.0000,0.0000
+P7,Vertex scalp,1,2,Initial force perception,0.5000,0.0440,0.0440
+P7,Vertex scalp,1,3,First force-change perception,2.3000,0.0590,0.0590
+P7,Vertex scalp,1,4,Second force-change perception,2.6000,0.2330,0.2330
+P7,Vertex scalp,1,5,Discomfort threshold,2.9000,0.5200,0.5200
+P7,Frontal scalp,5,1,Start,0.0000,0.0000,0.0000
+P7,Frontal scalp,5,2,Initial force perception,0.5000,0.0560,0.0112
+P7,Frontal scalp,5,3,First force-change perception,1.2000,0.6020,0.1204
+P7,Frontal scalp,5,4,Second force-change perception,2.0000,1.1710,0.2342
+P7,Frontal scalp,5,5,Discomfort threshold,2.5000,1.6250,0.3250
+P5,Frontal scalp,1,1,Start,0.0000,0.0000,0.0000
+P5,Frontal scalp,1,2,Initial force perception,0.5000,0.0560,0.0560
+P5,Frontal scalp,1,3,First force-change perception,0.9000,0.0850,0.0850
+P5,Frontal scalp,1,4,Second force-change perception,1.3000,0.1190,0.1190
+P5,Frontal scalp,1,5,Discomfort threshold,2.5000,0.3170,0.3170
+P5,Vertex scalp,1,1,Start,0.0000,0.0000,0.0000
+P5,Vertex scalp,1,2,Initial force perception,0.5000,0.0450,0.0450
+P5,Vertex scalp,1,3,First force-change perception,1.0000,0.1040,0.1040
+P5,Vertex scalp,1,4,Second force-change perception,1.8000,0.1680,0.1680
+P5,Vertex scalp,1,5,Discomfort threshold,2.0000,0.3350,0.3350
+P5,Frontal scalp,5,1,Start,0.0000,0.0000,0.0000
+P5,Frontal scalp,5,2,Initial force perception,0.5000,0.1670,0.0334
+P5,Frontal scalp,5,3,First force-change perception,1.5000,0.3810,0.0762
+P5,Frontal scalp,5,4,Second force-change perception,2.1000,0.6730,0.1346
+P5,Frontal scalp,5,5,Discomfort threshold,3.0000,1.4010,0.2802
+P8,Frontal scalp,1,1,Start,0.0000,0.0000,0.0000
+P8,Frontal scalp,1,2,Initial force perception,0.5000,0.0540,0.0540
+P8,Frontal scalp,1,3,First force-change perception,1.0000,0.0780,0.0780
+P8,Frontal scalp,1,4,Second force-change perception,1.5000,0.1180,0.1180
+P8,Frontal scalp,1,5,Discomfort threshold,2.2000,0.3260,0.3260
+P8,Vertex scalp,1,1,Start,0.0000,0.0000,0.0000
+P8,Vertex scalp,1,2,Initial force perception,0.6000,0.0590,0.0590
+P8,Vertex scalp,1,3,First force-change perception,1.4000,0.1010,0.1010
+P8,Vertex scalp,1,4,Second force-change perception,2.0000,0.1770,0.1770
+P8,Vertex scalp,1,5,Discomfort threshold,2.8000,0.3550,0.3550
+P8,Frontal scalp,5,1,Start,0.0000,0.0000,0.0000
+P8,Frontal scalp,5,2,Initial force perception,0.5000,0.1140,0.0228
+P8,Frontal scalp,5,3,First force-change perception,1.4000,0.1380,0.0276
+P8,Frontal scalp,5,4,Second force-change perception,2.4000,0.5120,0.1024
+P8,Frontal scalp,5,5,Discomfort threshold,3.5000,1.2680,0.2536
+P6,Frontal scalp,1,1,Start,0.0000,0.0000,0.0000
+P6,Frontal scalp,1,2,Initial force perception,0.5000,0.0520,0.0520
+P6,Frontal scalp,1,3,First force-change perception,1.0000,0.0940,0.0940
+P6,Frontal scalp,1,4,Second force-change perception,1.4000,0.1520,0.1520
+P6,Frontal scalp,1,5,Discomfort threshold,1.9000,0.3490,0.3490
+P6,Vertex scalp,1,1,Start,0.0000,0.0000,0.0000
+P6,Vertex scalp,1,2,Initial force perception,0.5000,0.0480,0.0480
+P6,Vertex scalp,1,3,First force-change perception,1.0000,0.0660,0.0660
+P6,Vertex scalp,1,4,Second force-change perception,1.8000,0.1780,0.1780
+P6,Vertex scalp,1,5,Discomfort threshold,2.8000,0.3780,0.3780
+P6,Frontal scalp,5,1,Start,0.0000,0.0000,0.0000
+P6,Frontal scalp,5,2,Initial force perception,0.5000,0.0510,0.0102
+P6,Frontal scalp,5,3,First force-change perception,1.1000,0.1820,0.0364
+P6,Frontal scalp,5,4,Second force-change perception,2.6000,0.5560,0.1112
+P6,Frontal scalp,5,5,Discomfort threshold,4.3000,1.2590,0.2518
+P11,Frontal scalp,1,1,Start,0.0000,0.0000,0.0000
+P11,Frontal scalp,1,2,Initial force perception,0.5000,0.0650,0.0650
+P11,Frontal scalp,1,3,First force-change perception,1.4000,0.0980,0.0980
+P11,Frontal scalp,1,4,Second force-change perception,2.3000,0.1850,0.1850
+P11,Frontal scalp,1,5,Discomfort threshold,3.5000,0.3510,0.3510
+P11,Vertex scalp,1,1,Start,0.0000,0.0000,0.0000
+P11,Vertex scalp,1,2,Initial force perception,0.6000,0.0980,0.0980
+P11,Vertex scalp,1,3,First force-change perception,1.5000,0.1080,0.1080
+P11,Vertex scalp,1,4,Second force-change perception,2.3000,0.2580,0.2580
+P11,Vertex scalp,1,5,Discomfort threshold,3.3000,0.3940,0.3940
+P11,Frontal scalp,5,1,Start,0.0000,0.0000,0.0000
+P11,Frontal scalp,5,2,Initial force perception,0.4000,0.0680,0.0136
+P11,Frontal scalp,5,3,First force-change perception,1.3000,0.3850,0.0770
+P11,Frontal scalp,5,4,Second force-change perception,2.3000,0.5560,0.1112
+P11,Frontal scalp,5,5,Discomfort threshold,3.1000,0.9600,0.1920
+P1,Frontal scalp,1,1,Start,0.0000,0.0000,0.0000
+P1,Frontal scalp,1,2,Initial force perception,0.4000,0.0410,0.0410
+P1,Frontal scalp,1,3,First force-change perception,1.2000,0.0810,0.0810
+P1,Frontal scalp,1,4,Second force-change perception,1.5000,0.2230,0.2230
+P1,Frontal scalp,1,5,Discomfort threshold,2.4000,0.3580,0.3580
+P1,Vertex scalp,1,1,Start,0.0000,0.0000,0.0000
+P1,Vertex scalp,1,2,Initial force perception,0.3000,0.0950,0.0950
+P1,Vertex scalp,1,3,First force-change perception,0.9000,0.1840,0.1840
+P1,Vertex scalp,1,4,Second force-change perception,2.3000,0.2550,0.2550
+P1,Vertex scalp,1,5,Discomfort threshold,3.2000,0.3470,0.3470
+P1,Frontal scalp,5,1,Start,0.0000,0.0000,0.0000
+P1,Frontal scalp,5,2,Initial force perception,0.4000,0.0620,0.0124
+P1,Frontal scalp,5,3,First force-change perception,1.4000,0.2950,0.0590
+P1,Frontal scalp,5,4,Second force-change perception,2.6000,0.6300,0.1260
+P1,Frontal scalp,5,5,Discomfort threshold,3.5000,0.9660,0.1932
+P2,Frontal scalp,1,1,Start,0.0000,0.0000,0.0000
+P2,Frontal scalp,1,2,Initial force perception,0.4000,0.0450,0.0450
+P2,Frontal scalp,1,3,First force-change perception,0.9000,0.0980,0.0980
+P2,Frontal scalp,1,4,Second force-change perception,1.7000,0.1930,0.1930
+P2,Frontal scalp,1,5,Discomfort threshold,2.6000,0.3800,0.3800
+P2,Vertex scalp,1,1,Start,0.0000,0.0000,0.0000
+P2,Vertex scalp,1,2,Initial force perception,0.6000,0.0850,0.0850
+P2,Vertex scalp,1,3,First force-change perception,1.4000,0.1290,0.1290
+P2,Vertex scalp,1,4,Second force-change perception,1.9000,0.2340,0.2340
+P2,Vertex scalp,1,5,Discomfort threshold,2.6000,0.3390,0.3390
+P2,Frontal scalp,5,1,Start,0.0000,0.0000,0.0000
+P2,Frontal scalp,5,2,Initial force perception,0.5000,0.0650,0.0130
+P2,Frontal scalp,5,3,First force-change perception,1.4000,0.3930,0.0786
+P2,Frontal scalp,5,4,Second force-change perception,1.9000,0.6920,0.1384
+P2,Frontal scalp,5,5,Discomfort threshold,2.5000,0.9910,0.1982
+P10,Frontal scalp,1,1,Start,0.0000,0.0000,0.0000
+P10,Frontal scalp,1,2,Initial force perception,0.4000,0.0440,0.0440
+P10,Frontal scalp,1,3,First force-change perception,0.8000,0.1080,0.1080
+P10,Frontal scalp,1,4,Second force-change perception,1.4000,0.2670,0.2670
+P10,Frontal scalp,1,5,Discomfort threshold,1.8000,0.3970,0.3970
+P10,Vertex scalp,1,1,Start,0.0000,0.0000,0.0000
+P10,Vertex scalp,1,2,Initial force perception,0.4000,0.0810,0.0810
+P10,Vertex scalp,1,3,First force-change perception,1.3000,0.1400,0.1400
+P10,Vertex scalp,1,4,Second force-change perception,2.1000,0.2150,0.2150
+P10,Vertex scalp,1,5,Discomfort threshold,2.8000,0.3910,0.3910
+P10,Frontal scalp,5,1,Start,0.0000,0.0000,0.0000
+P10,Frontal scalp,5,2,Initial force perception,0.4000,0.0850,0.0170
+P10,Frontal scalp,5,3,First force-change perception,1.0000,0.1540,0.0308
+P10,Frontal scalp,5,4,Second force-change perception,1.5000,0.5480,0.1096
+P10,Frontal scalp,5,5,Discomfort threshold,2.9000,1.0030,0.2006
+P3,Frontal scalp,1,1,Start,0.0000,0.0000,0.0000
+P3,Frontal scalp,1,2,Initial force perception,0.5000,0.0410,0.0410
+P3,Frontal scalp,1,3,First force-change perception,1.1000,0.1250,0.1250
+P3,Frontal scalp,1,4,Second force-change perception,1.5000,0.2270,0.2270
+P3,Frontal scalp,1,5,Discomfort threshold,1.9000,0.3340,0.3340
+P3,Vertex scalp,1,1,Start,0.0000,0.0000,0.0000
+P3,Vertex scalp,1,2,Initial force perception,0.7000,0.0730,0.0730
+P3,Vertex scalp,1,3,First force-change perception,1.3000,0.1850,0.1850
+P3,Vertex scalp,1,4,Second force-change perception,1.7000,0.2990,0.2990
+P3,Vertex scalp,1,5,Discomfort threshold,2.3000,0.3850,0.3850
+P3,Frontal scalp,5,1,Start,0.0000,0.0000,0.0000
+P3,Frontal scalp,5,2,Initial force perception,0.6000,0.0480,0.0096
+P3,Frontal scalp,5,3,First force-change perception,2.0000,0.1980,0.0396
+P3,Frontal scalp,5,4,Second force-change perception,2.6000,0.5660,0.1132
+P3,Frontal scalp,5,5,Discomfort threshold,3.5000,1.1800,0.2360
+P12,Frontal scalp,1,1,Start,0.0000,0.0000,0.0000
+P12,Frontal scalp,1,2,Initial force perception,0.3000,0.0650,0.0650
+P12,Frontal scalp,1,3,First force-change perception,1.1000,0.1030,0.1030
+P12,Frontal scalp,1,4,Second force-change perception,1.9000,0.2110,0.2110
+P12,Frontal scalp,1,5,Discomfort threshold,2.6000,0.3430,0.3430
+P12,Vertex scalp,1,1,Start,0.0000,0.0000,0.0000
+P12,Vertex scalp,1,2,Initial force perception,0.5000,0.0700,0.0700
+P12,Vertex scalp,1,3,First force-change perception,0.9000,0.1510,0.1510
+P12,Vertex scalp,1,4,Second force-change perception,1.4000,0.2150,0.2150
+P12,Vertex scalp,1,5,Discomfort threshold,2.1000,0.3430,0.3430
+P12,Frontal scalp,5,1,Start,0.0000,0.0000,0.0000
+P12,Frontal scalp,5,2,Initial force perception,0.6000,0.0650,0.0130
+P12,Frontal scalp,5,3,First force-change perception,1.9000,0.3780,0.0756
+P12,Frontal scalp,5,4,Second force-change perception,2.3000,0.5500,0.1100
+P12,Frontal scalp,5,5,Discomfort threshold,2.7000,0.9680,0.1936
