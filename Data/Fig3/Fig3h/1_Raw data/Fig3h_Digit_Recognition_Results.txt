@@ -1,0 +1,27 @@
+Digit Recognition Results
+==========================
+
+Overall Accuracy = 86.00%
+
+Participant 1: BP6 (blind)
+---------------------
+9 -> 5
+4 -> 6
+
+Participant 2: P7
+---------------------
+8 -> 2
+7 -> 1
+
+Participant 3: P5
+---------------------
+2 -> 7
+
+Participant 4: P1
+---------------------
+9 -> 5
+
+Participant 5: P10
+---------------------
+5 -> 4
+

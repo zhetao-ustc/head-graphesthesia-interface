@@ -1,0 +1,29 @@
+Letter Recognition Results
+==========================
+
+Overall Accuracy = 93.08%
+
+Participant 1: BP6 (blind)
+---------------------
+Q -> O
+K -> Not Recognized
+Y -> T
+
+Participant 2: P7
+---------------------
+X -> Y
+A -> H
+
+Participant 3: P5
+---------------------
+I -> Z
+
+Participant 4: P1
+---------------------
+T -> Y
+U -> V
+
+Participant 5: P10
+---------------------
+H -> N
+
