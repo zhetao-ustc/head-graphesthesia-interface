@@ -283,6 +283,10 @@ def covariance_ellipse(points):
         raise ValueError("At least two points are needed for an ellipse.")
 
     mean = points.mean(axis=0)
+
+    # Keep ddof=1 here to reproduce the original Fig. 2c covariance ellipse.
+    # This covariance controls only ellipse size/orientation; manuscript
+    # scalar SD values are exported separately with ddof=0 below.
     cov = np.cov(points, rowvar=False, ddof=1)
 
     eigvals, eigvecs = np.linalg.eigh(cov)
@@ -450,10 +454,17 @@ def export_source_data(stage_points, out_file):
         points = stage_points[stage]
 
         mean, width, height, angle = covariance_ellipse(points)
+
+        # Preserve the original plotted 1σ covariance ellipse: the final
+        # figure was generated from the sample covariance (ddof=1).
         cov = np.cov(points, rowvar=False, ddof=1)
 
-        sd_depth = np.std(points[:, 0], ddof=1)
-        sd_force = np.std(points[:, 1], ddof=1)
+        # The scalar mean ± s.d. values reported in the manuscript and in
+        # the original analysis_data summary use the n-normalized standard
+        # deviation (NumPy ddof=0). Keep this separate from the covariance
+        # used only for the ellipse geometry above.
+        sd_depth = np.std(points[:, 0], ddof=0)
+        sd_force = np.std(points[:, 1], ddof=0)
 
         rows.append([
             stage,
