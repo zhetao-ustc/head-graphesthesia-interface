@@ -1,0 +1,594 @@
+===START_MODE1===
+%1号开关，向前，刺激
+commandSequence{1} = generate_packet(0,1,3,3);
+===END_MODE1===
+
+===START_MODE2===
+% 1号开关，向前，返回
+commandSequence{1} = generate_packet(0,1,3,2);
+===END_MODE2===
+
+===START_MODE3===
+% 1号开关，向前，不动
+commandSequence{1} = generate_packet(0,1,3,1);
+===END_MODE3===
+
+===START_MODE4===
+% 2号开关，向左，刺激
+commandSequence{1} = generate_packet(0,4,5,3);
+===END_MODE4===
+
+===START_MODE5===
+%2号开关，向左，返回
+commandSequence{1} = generate_packet(0,4,5,2);
+===END_MODE5===
+
+===START_MODE6===
+%2号开关，向左，不动
+commandSequence{1} = generate_packet(0,4,5,1);
+===END_MODE6===
+
+===START_MODE7===
+%3号开关，向右，刺激
+commandSequence{1} = generate_packet(0,4,1,3);
+===END_MODE7===
+
+===START_MODE8===
+%3号开关，向右，返回
+commandSequence{1} = generate_packet(0,4,1,2);
+===END_MODE8===
+
+===START_MODE9===
+%3号开关，向右，不动
+commandSequence{1} = generate_packet(0,4,1,1);
+===END_MODE9===
+
+===START_MODE10===
+%4号开关，向后，刺激
+commandSequence{1} = generate_packet(0,7,3,3);
+===END_MODE10===
+
+===START_MODE11===
+%4号开关，向后，返回
+commandSequence{1} = generate_packet(0,7,3,2);
+===END_MODE11===
+
+===START_MODE12===
+%4号开关，向后，不动
+commandSequence{1} = generate_packet(0,7,3,1);
+===END_MODE12===
+
+===START_MODE13===
+%5号开关，左上，刺激
+commandSequence{1} = generate_packet(0,1,5,3);
+===END_MODE13===
+
+===START_MODE14===
+%5号开关，左上，返回
+commandSequence{1} = generate_packet(0,1,5,2);
+===END_MODE14===
+
+===START_MODE15===
+%5号开关，左上，不动
+commandSequence{1} = generate_packet(0,1,5,1);
+===END_MODE15===
+
+===START_MODE16===
+%6号开关，右上，刺激
+commandSequence{1} = generate_packet(0,1,1,3);
+===END_MODE16===
+
+===START_MODE17===
+%6号开关，右上，返回
+commandSequence{1} = generate_packet(0,1,1,2);
+===END_MODE17===
+
+===START_MODE18===
+%6号开关，右上，不动
+commandSequence{1} = generate_packet(0,1,1,1);
+===END_MODE18===
+
+===START_MODE19===
+%7号开关，左下，刺激
+commandSequence{1} = generate_packet(0,7,5,3);
+===END_MODE19===
+
+===START_MODE20===
+%7号开关，左下，返回
+commandSequence{1} = generate_packet(0,7,5,2);
+===END_MODE20===
+
+===START_MODE21===
+%7号开关，左下，不动
+commandSequence{1} = generate_packet(0,7,5,1);
+===END_MODE21===
+
+===START_MODE22===
+%8号开关，右下，刺激
+commandSequence{1} = generate_packet(0,7,1,3);
+===END_MODE22===
+
+===START_MODE23===
+%8号开关，右下，返回
+commandSequence{1} = generate_packet(0,7,1,2);
+===END_MODE23===
+
+===START_MODE24===
+%8号开关，右下，不动
+commandSequence{1} = generate_packet(0,7,1,1);
+===END_MODE24===
+
+===START_MODE25===
+%9号开关，启动，刺激
+commandSequence{1} = generate_packet(0,4,3,3);
+===END_MODE25===
+
+===START_MODE26===
+%9号开关，启动，返回
+commandSequence{1} = generate_packet(0,4,3,2);
+===END_MODE26===
+
+===START_MODE27===
+%9号开关，启动，不动
+commandSequence{1} = generate_packet(0,4,3,1);
+===END_MODE27===
+
+===START_MODE28===
+%10号开关，停止，刺激
+commandSequence{1} = generate_packet(0,5,3,3);
+===END_MODE28===
+
+===START_MODE29===
+%10号开关，停止，返回
+commandSequence{1} = generate_packet(0,5,3,2);
+===END_MODE29===
+
+===START_MODE30===
+%10号开关，停止，不动
+commandSequence{1} = generate_packet(0,5,3,1);
+===END_MODE30===
+
+===START_MODE31===
+%11号开关，直行，刺激
+commandSequence{1} = generate_packet(0,3,4,3);
+===END_MODE31===
+
+===START_MODE32===
+%11号开关，直行，返回
+commandSequence{1} = generate_packet(0,3,4,2);
+===END_MODE32===
+
+===START_MODE33===
+%11号开关，直行，不动
+commandSequence{1} = generate_packet(0,3,4,1);
+===END_MODE33===
+
+===START_MODE34===
+%12号开关，直行2，刺激
+commandSequence{1} = generate_packet(0,2,4,3);
+===END_MODE34===
+
+===START_MODE35===
+%12号开关，直行2，返回
+commandSequence{1} = generate_packet(0,2,4,2);
+===END_MODE35===
+
+===START_MODE36===
+%12号开关，直行2，不动
+commandSequence{1} = generate_packet(0,2,4,1);
+===END_MODE36===
+
+===START_MODE37===
+%13号开关，转身，刺激
+commandSequence{1} = generate_packet(0,3,2,3);
+===END_MODE37===
+
+===START_MODE38===
+%13号开关，转身，返回
+commandSequence{1} = generate_packet(0,3,2,2);
+===END_MODE38===
+
+===START_MODE39===
+%13号开关，转身，不动
+commandSequence{1} = generate_packet(0,3,2,1);
+===END_MODE39===
+
+===START_MODE40===
+%14号开关，转身2，刺激
+commandSequence{1} = generate_packet(0,2,2,3);
+===END_MODE40===
+
+===START_MODE41===
+%14号开关，转身2，返回
+commandSequence{1} = generate_packet(0,2,2,2);
+===END_MODE41===
+
+===START_MODE42===
+%14号开关，转身2，不动
+commandSequence{1} = generate_packet(0,2,2,1);
+===END_MODE42===
+
+===START_MODE43===
+%15号开关，平移，刺激
+commandSequence{1} = generate_packet(0,6,4,3);
+===END_MODE43===
+
+===START_MODE44===
+%15号开关，平移，返回
+commandSequence{1} = generate_packet(0,6,4,2);
+===END_MODE44===
+
+===START_MODE45===
+%15号开关，平移，不动
+commandSequence{1} = generate_packet(0,6,4,1);
+===END_MODE45===
+
+===START_MODE46===
+%16号开关，前进2，刺激
+commandSequence{1} = generate_packet(0,2,3,3);
+===END_MODE46===
+
+===START_MODE47===
+%16号开关，前进2，返回
+commandSequence{1} = generate_packet(0,2,3,2);
+===END_MODE47===
+
+===START_MODE48===
+%16号开关，前进2，不动
+commandSequence{1} = generate_packet(0,2,3,1);
+===END_MODE48===
+
+===START_MODE49===
+%17号开关，前进3，刺激
+commandSequence{1} = generate_packet(0,3,3,3);
+===END_MODE49===
+
+===START_MODE50===
+%17号开关，前进3，返回
+commandSequence{1} = generate_packet(0,3,3,2);
+===END_MODE50===
+
+===START_MODE51===
+%17号开关，前进3，不动
+commandSequence{1} = generate_packet(0,3,3,1);
+===END_MODE51===
+
+===START_MODE52===
+%18号开关，前进4，刺激
+commandSequence{1} = generate_packet(0,1,4,3);
+===END_MODE52===
+
+===START_MODE53===
+%18号开关，前进4，返回
+commandSequence{1} = generate_packet(0,1,4,2);
+===END_MODE53===
+
+===START_MODE54===
+%18号开关，前进4，不动
+commandSequence{1} = generate_packet(0,1,4,1);
+===END_MODE54===
+
+===START_MODE55===
+%19号开关，前进5，刺激
+commandSequence{1} = generate_packet(0,1,2,3);
+===END_MODE55===
+
+===START_MODE56===
+%19号开关，前进5，返回
+commandSequence{1} = generate_packet(0,1,2,2);
+===END_MODE56===
+
+===START_MODE57===
+%19号开关，前进5，不动
+commandSequence{1} = generate_packet(0,1,2,1);
+===END_MODE57===
+
+===START_MODE58===
+%数字 4
+commandSequence{1}=generate_packet(0,2,4,3);
+commandSequence{2}=generate_packet(0,3,4,3);
+commandSequence{3}=generate_packet(0,4,4,3);
+commandSequence{4}=generate_packet(0,4,3,3);
+commandSequence{5}=generate_packet(0,4,2,3);
+commandSequence{6}=generate_packet(0,2,2,3);
+commandSequence{7}=generate_packet(0,3,2,3);
+commandSequence{8}=generate_packet(0,5,2,3);
+commandSequence{9}=generate_packet(0,6,2,3);
+commandSequence{10} = generate_packet(0,2,4,2);
+commandSequence{11} = generate_packet(0,3,4,2);
+commandSequence{12} = generate_packet(0,4,4,2);
+commandSequence{13} = generate_packet(0,4,3,2);
+commandSequence{14} = generate_packet(0,4,2,2);
+commandSequence{15} = generate_packet(0,2,2,2);
+commandSequence{16} = generate_packet(0,3,2,2);
+commandSequence{17} = generate_packet(0,5,2,2);
+commandSequence{18} = generate_packet(0,6,2,2);
+===END_MODE58===
+
+===START_MODE59===
+%数字 5
+commandSequence{1}=generate_packet(0,2,4,3);
+commandSequence{2}=generate_packet(0,3,4,3);
+commandSequence{3}=generate_packet(0,4,4,3);
+commandSequence{4}=generate_packet(0,4,3,3);
+commandSequence{5}=generate_packet(0,4,2,3);
+commandSequence{6}=generate_packet(0,5,2,3);
+commandSequence{7}=generate_packet(0,6,2,3);
+commandSequence{8}=generate_packet(0,6,3,3);
+commandSequence{9}=generate_packet(0,6,4,3);
+commandSequence{10}=generate_packet(0,2,3,3);
+commandSequence{11}=generate_packet(0,2,2,3);
+commandSequence{12} = generate_packet(0,2,4,2);
+commandSequence{13} = generate_packet(0,3,4,2);
+commandSequence{14} = generate_packet(0,4,4,2);
+commandSequence{15} = generate_packet(0,4,3,2);
+commandSequence{16} = generate_packet(0,4,2,2);
+commandSequence{17} = generate_packet(0,5,2,2);
+commandSequence{18} = generate_packet(0,6,2,2);
+commandSequence{19} = generate_packet(0,6,3,2);
+commandSequence{20} = generate_packet(0,6,4,2);
+commandSequence{21} = generate_packet(0,2,3,2);
+commandSequence{22} = generate_packet(0,2,2,2);
+===END_MODE59===
+
+===START_MODE60===
+%数字 6
+commandSequence{1}=generate_packet(0,2,2,3);
+commandSequence{2}=generate_packet(0,2,3,3);
+commandSequence{3}=generate_packet(0,2,4,3);
+commandSequence{4}=generate_packet(0,3,4,3);
+commandSequence{5}=generate_packet(0,4,4,3);
+commandSequence{6}=generate_packet(0,5,4,3);
+commandSequence{7}=generate_packet(0,6,4,3);
+commandSequence{8}=generate_packet(0,6,3,3);
+commandSequence{9}=generate_packet(0,6,2,3);
+commandSequence{10}=generate_packet(0,5,2,3);
+commandSequence{11}=generate_packet(0,4,2,3);
+commandSequence{12}=generate_packet(0,4,3,3);
+commandSequence{13} = generate_packet(0,2,2,2);
+commandSequence{14} = generate_packet(0,2,3,2);
+commandSequence{15} = generate_packet(0,2,4,2);
+commandSequence{16} = generate_packet(0,3,4,2);
+commandSequence{17} = generate_packet(0,4,4,2);
+commandSequence{18} = generate_packet(0,5,4,2);
+commandSequence{19} = generate_packet(0,6,4,2);
+commandSequence{20} = generate_packet(0,6,3,2);
+commandSequence{21} = generate_packet(0,6,2,2);
+commandSequence{22} = generate_packet(0,5,2,2);
+commandSequence{23} = generate_packet(0,4,2,2);
+commandSequence{24} = generate_packet(0,4,3,2);
+===END_MODE60===
+
+===START_MODE61===
+%数字 7
+commandSequence{1}=generate_packet(0,2,4,3);
+commandSequence{2}=generate_packet(0,2,3,3);
+commandSequence{3}=generate_packet(0,2,2,3);
+commandSequence{4}=generate_packet(0,3,2,3);
+commandSequence{5}=generate_packet(0,4,2,3);
+commandSequence{6}=generate_packet(0,5,2,3);
+commandSequence{7}=generate_packet(0,6,2,3);
+commandSequence{8} = generate_packet(0,2,4,2);
+commandSequence{9} = generate_packet(0,2,3,2);
+commandSequence{10} = generate_packet(0,2,2,2);
+commandSequence{11} = generate_packet(0,3,2,2);
+commandSequence{12} = generate_packet(0,4,2,2);
+commandSequence{13} = generate_packet(0,5,2,2);
+commandSequence{14} = generate_packet(0,6,2,2);
+===END_MODE61===
+
+===START_MODE62===
+%数字8
+commandSequence{1}=generate_packet(0,2,4,3);
+commandSequence{2}=generate_packet(0,2,3,3);
+commandSequence{3}=generate_packet(0,2,2,3);
+commandSequence{4}=generate_packet(0,3,2,3);
+commandSequence{5}=generate_packet(0,4,2,3);
+commandSequence{6}=generate_packet(0,4,3,3);
+commandSequence{7}=generate_packet(0,4,4,3);
+commandSequence{8}=generate_packet(0,5,4,3);
+commandSequence{9}=generate_packet(0,6,4,3);
+commandSequence{10}=generate_packet(0,6,3,3);
+commandSequence{11}=generate_packet(0,6,2,3);
+commandSequence{12}=generate_packet(0,5,2,3);
+commandSequence{13}=generate_packet(0,3,4,3);
+commandSequence{14} = generate_packet(0,2,4,2);
+commandSequence{15} = generate_packet(0,2,3,2);
+commandSequence{16} = generate_packet(0,2,2,2);
+commandSequence{17} = generate_packet(0,3,2,2);
+commandSequence{18} = generate_packet(0,4,2,2);
+commandSequence{19} = generate_packet(0,4,3,2);
+commandSequence{20} = generate_packet(0,4,4,2);
+commandSequence{21} = generate_packet(0,5,4,2);
+commandSequence{22} = generate_packet(0,6,4,2);
+commandSequence{23} = generate_packet(0,6,3,2);
+commandSequence{24} = generate_packet(0,6,2,2);
+commandSequence{25} = generate_packet(0,5,2,2);
+commandSequence{26} = generate_packet(0,3,4,2);
+===END_MODE62===
+
+===START_MODE63===
+%数字 9
+commandSequence{1}=generate_packet(0,2,2,3);
+commandSequence{2}=generate_packet(0,2,3,3);
+commandSequence{3}=generate_packet(0,2,4,3);
+commandSequence{4}=generate_packet(0,3,4,3);
+commandSequence{5}=generate_packet(0,4,4,3);
+commandSequence{6}=generate_packet(0,4,3,3);
+commandSequence{7}=generate_packet(0,4,2,3);
+commandSequence{8}=generate_packet(0,3,2,3);
+commandSequence{9}=generate_packet(0,5,2,3);
+commandSequence{10}=generate_packet(0,6,2,3);
+commandSequence{11} = generate_packet(0,2,2,2);
+commandSequence{12} = generate_packet(0,2,3,2);
+commandSequence{13} = generate_packet(0,2,4,2);
+commandSequence{14} = generate_packet(0,3,4,2);
+commandSequence{15} = generate_packet(0,4,4,2);
+commandSequence{16} = generate_packet(0,4,3,2);
+commandSequence{17} = generate_packet(0,4,2,2);
+commandSequence{18} = generate_packet(0,3,2,2);
+commandSequence{19} = generate_packet(0,5,2,2);
+commandSequence{20} = generate_packet(0,6,2,2);
+===END_MODE63===
+
+===START_MODE64===
+%数字 0
+commandSequence{1}=generate_packet(0,2,4,3);
+commandSequence{2}=generate_packet(0,3,4,3);
+commandSequence{3}=generate_packet(0,4,4,3);
+commandSequence{4}=generate_packet(0,5,4,3);
+commandSequence{5}=generate_packet(0,6,4,3);
+commandSequence{6}=generate_packet(0,6,3,3);
+commandSequence{7}=generate_packet(0,6,2,3);
+commandSequence{8}=generate_packet(0,5,2,3);
+commandSequence{9}=generate_packet(0,4,2,3);
+commandSequence{10}=generate_packet(0,3,2,3);
+commandSequence{11}=generate_packet(0,2,2,3);
+commandSequence{12}=generate_packet(0,2,3,3);
+commandSequence{13} = generate_packet(0,2,4,2);
+commandSequence{14} = generate_packet(0,3,4,2);
+commandSequence{15} = generate_packet(0,4,4,2);
+commandSequence{16} = generate_packet(0,5,4,2);
+commandSequence{17} = generate_packet(0,6,4,2);
+commandSequence{18} = generate_packet(0,6,3,2);
+commandSequence{19} = generate_packet(0,6,2,2);
+commandSequence{20} = generate_packet(0,5,2,2);
+commandSequence{21} = generate_packet(0,4,2,2);
+commandSequence{22} = generate_packet(0,3,2,2);
+commandSequence{23} = generate_packet(0,2,2,2);
+commandSequence{24} = generate_packet(0,2,3,2);
+===END_MODE64===
+
+===START_MODE65===
+%全部下
+commandSequence{1} = generate_packet(0,1,1,3);
+commandSequence{2} = generate_packet(0,1,2,3);
+commandSequence{3} = generate_packet(0,1,3,3);
+commandSequence{4} = generate_packet(0,1,4,3);
+commandSequence{5} = generate_packet(0,1,5,3);
+commandSequence{6} = generate_packet(0,2,1,3);
+commandSequence{7} = generate_packet(0,2,2,3);
+commandSequence{8} = generate_packet(0,2,3,3);
+commandSequence{9} = generate_packet(0,2,4,3);
+commandSequence{10} = generate_packet(0,2,5,3);
+commandSequence{11} = generate_packet(0,3,1,3);
+commandSequence{12} = generate_packet(0,3,2,3);
+commandSequence{13} = generate_packet(0,3,3,3);
+commandSequence{14} = generate_packet(0,3,4,3);
+commandSequence{15} = generate_packet(0,3,5,3);
+commandSequence{16} = generate_packet(0,4,1,3);
+commandSequence{17} = generate_packet(0,4,2,3);
+commandSequence{18} = generate_packet(0,4,3,3);
+commandSequence{19} = generate_packet(0,4,4,3);
+commandSequence{20} = generate_packet(0,4,5,3);
+commandSequence{21} = generate_packet(0,5,1,3);
+commandSequence{22} = generate_packet(0,5,2,3);
+commandSequence{23} = generate_packet(0,5,3,3);
+commandSequence{24} = generate_packet(0,5,4,3);
+commandSequence{25} = generate_packet(0,5,5,3);
+commandSequence{26} = generate_packet(0,6,1,3);
+commandSequence{27} = generate_packet(0,6,2,3);
+commandSequence{28} = generate_packet(0,6,3,3);
+commandSequence{29} = generate_packet(0,6,4,3);
+commandSequence{30} = generate_packet(0,6,5,3);
+commandSequence{31} = generate_packet(0,7,1,3);
+commandSequence{32} = generate_packet(0,7,2,3);
+commandSequence{33} = generate_packet(0,7,3,3);
+commandSequence{34} = generate_packet(0,7,4,3);
+commandSequence{35} = generate_packet(0,7,5,3);
+commandSequence{36} = generate_packet(0,8,1,3);
+commandSequence{37} = generate_packet(0,8,2,3);
+commandSequence{38} = generate_packet(0,8,3,3);
+commandSequence{39} = generate_packet(0,8,4,3);
+commandSequence{40} = generate_packet(0,8,5,3);
+===END_MODE65===
+
+===START_MODE66===
+%前刺激
+commandSequence{1} = generate_packet(0,2,4,3);
+commandSequence{2} = generate_packet(0,2,3,3);
+commandSequence{3} = generate_packet(0,2,2,3);
+commandSequence{1} = generate_packet(0,2,4,2);
+commandSequence{2} = generate_packet(0,2,3,2);
+commandSequence{3} = generate_packet(0,2,2,2);
+===END_MODE66===
+
+===START_MODE67===
+%后刺激
+commandSequence{1} = generate_packet(0,7,4,3);
+commandSequence{2} = generate_packet(0,7,3,3);
+commandSequence{3} = generate_packet(0,7,2,3);
+commandSequence{1} = generate_packet(0,7,4,2);
+commandSequence{2} = generate_packet(0,7,3,2);
+commandSequence{3} = generate_packet(0,7,2,2);
+===END_MODE67===
+
+===START_MODE68===
+%左刺激
+commandSequence{1} = generate_packet(0,3,5,3);
+commandSequence{2} = generate_packet(0,4,5,3);
+commandSequence{3} = generate_packet(0,5,5,3);
+commandSequence{1} = generate_packet(0,3,5,2);
+commandSequence{2} = generate_packet(0,4,5,2);
+commandSequence{3} = generate_packet(0,5,5,2);
+===END_MODE68===
+
+===START_MODE69===
+%右刺激
+commandSequence{1} = generate_packet(0,3,1,3);
+commandSequence{2} = generate_packet(0,4,1,3);
+commandSequence{3} = generate_packet(0,5,1,3);
+commandSequence{1} = generate_packet(0,3,1,2);
+commandSequence{2} = generate_packet(0,4,1,2);
+commandSequence{3} = generate_packet(0,5,1,2);
+===END_MODE69===
+
+===START_MODE70===
+%第四排横向刺激
+commandSequence{1} = generate_packet(0,4,4,3);
+commandSequence{2} = generate_packet(0,4,3,3);
+commandSequence{3} = generate_packet(0,4,2,3);
+commandSequence{1} = generate_packet(0,4,4,2);
+commandSequence{2} = generate_packet(0,4,3,2);
+commandSequence{3} = generate_packet(0,4,2,2);
+===END_MODE70===
+
+===START_MODE71===
+%第六排横向刺激
+commandSequence{1} = generate_packet(0,6,4,3);
+commandSequence{2} = generate_packet(0,6,3,3);
+commandSequence{3} = generate_packet(0,6,2,3);
+commandSequence{1} = generate_packet(0,6,4,2);
+commandSequence{2} = generate_packet(0,6,3,2);
+commandSequence{3} = generate_packet(0,6,2,2);
+===END_MODE71===
+
+===START_MODE72===
+%第八排横向刺激
+commandSequence{1} = generate_packet(0,8,4,3);
+commandSequence{2} = generate_packet(0,8,3,3);
+commandSequence{3} = generate_packet(0,8,2,3);
+commandSequence{1} = generate_packet(0,8,4,2);
+commandSequence{2} = generate_packet(0,8,3,2);
+commandSequence{3} = generate_packet(0,8,2,2);
+===END_MODE72===
+
+===START_MODE73===
+%第一列纵向刺激上
+commandSequence{1} = generate_packet(0,1,1,3);
+commandSequence{2} = generate_packet(0,2,1,3);
+commandSequence{3} = generate_packet(0,3,1,3);
+commandSequence{1} = generate_packet(0,1,1,2);
+commandSequence{2} = generate_packet(0,2,1,2);
+commandSequence{3} = generate_packet(0,3,1,2);
+===END_MODE73===
+
+===START_MODE74===
+%第一列纵向刺激下
+commandSequence{1} = generate_packet(0,6,1,3);
+commandSequence{2} = generate_packet(0,7,1,3);
+commandSequence{3} = generate_packet(0,8,1,3);
+commandSequence{1} = generate_packet(0,6,1,2);
+commandSequence{2} = generate_packet(0,7,1,2);
+commandSequence{3} = generate_packet(0,8,1,2);
+===END_MODE74===
